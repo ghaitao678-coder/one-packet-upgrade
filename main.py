@@ -6,6 +6,8 @@ SENTENCE = (
     "fiery, restaurant-worthy bowl."
 )
 
+assert 1 <= len(SENTENCE) <= 180, len(SENTENCE)
+
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(SENTENCE)
